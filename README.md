@@ -1,0 +1,17 @@
+# Valu Finance
+
+Personal finance tracker that keeps your data in your own Google Drive. Live at **https://pwa.valu-app.com**.
+
+- Runs entirely in the browser (Vue, no build step). Data is read and written directly to Google Sheets in the user's own Drive, using only the `drive.file` permission.
+- `cloudflare-worker/` is the small sign-in helper (`valu-auth`) that exchanges Google sign-in codes for tokens. It stores nothing; the refresh token is returned to the browser encrypted.
+- `dev/` is a development copy published at `/dev/`.
+
+## Deploy
+
+Cloudflare Worker `valu-finance` (static assets, see `wrangler.jsonc`), connected to this repo: every push to `main` deploys.
+Files listed in `.assetsignore` are never published. Security headers are in `_headers`.
+Bump `version.js` on every release so installed apps pick up the update.
+
+Privacy policy: https://valu-app.com/privacy/ · Website: https://valu-app.com/finance/
+
+Formerly developed in the `valu-pwa` folder of `mic79/vivido-design`.

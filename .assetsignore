@@ -14,3 +14,10 @@ package-lock.json
 # dev/ is published at /dev/ (tests and notes are kept out of the upload).
 dev/tests
 dev/DEV-NOTES.md
+# Not part of the app (old landing-page drafts, repo files).
+web
+web2
+README.md
+wrangler.jsonc
+.git
+.gitattributes
