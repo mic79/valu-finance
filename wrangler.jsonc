@@ -6,6 +6,7 @@
     "directory": "./"
   },
   "routes": [
-    { "pattern": "pwa.valu-app.com", "custom_domain": true }
+    { "pattern": "finance.valu-app.com", "custom_domain": true },
+    { "pattern": "pwa.valu-app.com", "custom_domain": true } // old address: a Cloudflare redirect rule sends it to finance.valu-app.com
   ]
 }

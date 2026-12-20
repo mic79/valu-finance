@@ -1,6 +1,7 @@
 # Valu Finance
 
-Personal finance tracker that keeps your data in your own Google Drive. Live at **https://pwa.valu-app.com**.
+Personal finance tracker that keeps your data in your own Google Drive. Live at **https://finance.valu-app.com**.
+The old address https://pwa.valu-app.com redirects there (Cloudflare Redirect Rule on the valu-app.com zone).
 
 - Runs entirely in the browser (Vue, no build step). Data is read and written directly to Google Sheets in the user's own Drive, using only the `drive.file` permission.
 - `cloudflare-worker/` is the small sign-in helper (`valu-auth`) that exchanges Google sign-in codes for tokens. It stores nothing; the refresh token is returned to the browser encrypted.
