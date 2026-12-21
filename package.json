@@ -4,10 +4,16 @@
   "description": "Personal finance PWA backed by Google Sheets",
   "private": true,
   "devDependencies": {
-    "wrangler": "^4.79.0"
+    "wrangler": "^4.79.0",
+    "vue": "3.5.44",
+    "@vue/compiler-dom": "3.5.44",
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "parse5": "^7.2.1"
   },
   "scripts": {
     "deploy": "wrangler deploy",
-    "preview": "wrangler dev"
+    "preview": "wrangler dev",
+    "build": "node scripts/build.mjs"
   }
 }
