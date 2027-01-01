@@ -702,6 +702,9 @@ export default {
 
     const availableYears = computed(() => {
       const years = new Set(balanceHistory.value.map(h => h.year));
+      // The table opens on the current year, which has no entries yet in early January.
+      // It must still be in the list, or the arrows cannot find their position.
+      years.add(new Date().getFullYear());
       return [...years].sort((a, b) => a - b);
     });
 
